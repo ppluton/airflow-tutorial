@@ -1,0 +1,8 @@
+.env
+config/
+logs/
+dags/__pycache__/
+dags/files/
+**/__pycache__/
+*.pyc
+.DS_Store
